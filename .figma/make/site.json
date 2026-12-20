@@ -1,0 +1,10 @@
+{
+  "description": "A magical, personalized birthday gift website for your girlfriend, filled with heartfelt letters, sweet memories, and charming interactive surprises she can revisit anytime.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
