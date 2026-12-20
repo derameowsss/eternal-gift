@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <!--HEAD START-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Dunia kecil yang dibuat dengan penuh cinta untuk ulang tahun 24 Desember." />
+    <title>A Little Gift, A Forever Memory</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/svg" href="assets/favicon-panda.svg"/>
+    <!--HEAD END-->
+  </head>
+  <body>
+    <!--BODY START-->
+    <svg class="symbol-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="fur" x2=".18" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fffefa"/><stop offset=".65" stop-color="#f1f5ff"/><stop offset="1" stop-color="#b8c9e8"/></linearGradient>
+        <linearGradient id="ink" x2=".22" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#414d70"/><stop offset="1" stop-color="#141d39"/></linearGradient>
+        <radialGradient id="blush"><stop stop-color="#f4adbf"/><stop offset="1" stop-color="#f4adbf" stop-opacity="0"/></radialGradient>
+        <linearGradient id="heart-fill" x2=".2" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fce2f4"/><stop offset="1" stop-color="#c68dc9"/></linearGradient>
+      </defs>
+      <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 8.6c0 4.5-8.8 9.9-8.8 9.9S3.2 13.1 3.2 8.6a4.4 4.4 0 0 1 8.8-.5 4.4 4.4 0 0 1 8.8.5Z" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round"/></symbol>
+      <symbol id="sparkle" viewBox="0 0 28 28"><path fill="currentColor" d="M14 0c.9 9.5 4.5 13.1 14 14-9.5.9-13.1 4.5-14 14C13.1 18.5 9.5 14.9 0 14 9.5 13.1 13.1 9.5 14 0Z"/></symbol>
+      <symbol id="panda" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="161" rx="72" ry="11" fill="#131b40" opacity=".22"/>
+        <path d="M49 119c-14 7-21 20-12 29 7 6 20 0 28-10m67-19c14 7 21 20 12 29-7 6-20 0-28-10" fill="url(#ink)"/>
+        <ellipse cx="90" cy="133" rx="47" ry="31" fill="url(#fur)"/>
+        <ellipse cx="54" cy="149" rx="22" ry="16" transform="rotate(-19 54 149)" fill="url(#ink)"/>
+        <ellipse cx="126" cy="149" rx="22" ry="16" transform="rotate(19 126 149)" fill="url(#ink)"/>
+        <path d="M46 148c4-6 15-6 18 0s-5 10-11 9-10-4-7-9Zm70 0c4-6 15-6 18 0s-5 10-11 9-10-4-7-9Z" fill="#8291b6" opacity=".5"/>
+        <circle cx="40" cy="46" r="23" fill="url(#ink)"/><circle cx="140" cy="46" r="23" fill="url(#ink)"/>
+        <path d="M27 43c0-8 6-14 14-14m86 14c0-8 6-14 14-14" fill="none" stroke="#8595bb" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+        <path d="M22 84c0-32 30-57 68-57s68 25 68 57-25 50-68 50-68-18-68-50Z" fill="url(#fur)"/>
+        <ellipse cx="58" cy="83" rx="18" ry="23" transform="rotate(30 58 83)" fill="url(#ink)"/>
+        <ellipse cx="122" cy="83" rx="18" ry="23" transform="rotate(-30 122 83)" fill="url(#ink)"/>
+        <ellipse cx="63" cy="82" rx="6" ry="8" fill="#111931"/><ellipse cx="117" cy="82" rx="6" ry="8" fill="#111931"/>
+        <circle cx="65" cy="79" r="2.4" fill="#fff"/><circle cx="115" cy="79" r="2.4" fill="#fff"/>
+        <ellipse cx="43" cy="103" rx="15" ry="9" fill="url(#blush)"/><ellipse cx="137" cy="103" rx="15" ry="9" fill="url(#blush)"/>
+        <path d="M83 97c0-4 14-4 14 0 0 3-5 6-7 6s-7-3-7-6Z" fill="#252e4d"/>
+        <path d="M90 102v3m-10 1c3 5 8 5 10-1 2 6 7 6 10 1" fill="none" stroke="#39445f" stroke-width="1.8" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="panda-heart" viewBox="0 0 180 180">
+        <use href="#panda"/>
+        <path d="M90 158c-8-6-27-17-27-29 0-15 19-16 27-5 8-11 27-10 27 5 0 12-19 23-27 29Z" fill="url(#heart-fill)" stroke="#f5d8ef" stroke-width="1.5"/>
+        <path d="M70 129c1-4 4-6 8-6" fill="none" stroke="#fff3f9" stroke-width="2" stroke-linecap="round"/>
+        <ellipse cx="63" cy="137" rx="10" ry="7" fill="url(#ink)" transform="rotate(18 63 137)"/>
+        <ellipse cx="117" cy="137" rx="10" ry="7" fill="url(#ink)" transform="rotate(-18 117 137)"/>
+      </symbol>
+    </svg>
+
+    <main id="root">
+      <section class="opening sky" id="opening" aria-labelledby="opening-title">
+        <header class="opening-header">
+          <div class="wordmark"><span class="brand-icon"><svg aria-hidden="true"><use href="#icon-heart"/></svg></span><span>A Little Gift<span class="wordmark-sub">A Forever Memory</span></span></div>
+          <div class="header-date"><svg aria-hidden="true"><use href="#sparkle"/></svg><time datetime="12-24">DECEMBER 24</time></div>
+        </header>
+        <div class="stars" aria-hidden="true"></div>
+        <div class="cloudbank" aria-hidden="true"></div>
+        <div class="opening-content">
+          <p class="eyebrow opening-kicker"><span aria-hidden="true">✦</span> KEJUTAN ULANG TAHUN <span aria-hidden="true">✦</span></p>
+          <h1 id="opening-title">Ada sesuatu yang spesial<br /><em>lagi nunggu kamu...</em></h1>
+          <p class="opening-note">Hadiah ini selalu buat kamu, dan bakal selalu ada buat kamu, sama seperti aku.</p>
+          <button class="gift-trigger" id="gift-trigger" type="button" aria-label="Buka hadiah ulang tahunmu" aria-controls="birthday-world">
+            <svg class="gift-art" viewBox="0 0 550 328" aria-hidden="true">
+              <defs>
+                <linearGradient id="box-front" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#c4e6ff"/><stop offset=".47" stop-color="#91b9ec"/><stop offset="1" stop-color="#6489c9"/></linearGradient>
+                <linearGradient id="box-side" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#87afe8"/><stop offset="1" stop-color="#4864a9"/></linearGradient>
+                <linearGradient id="box-top" x2=".7" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f1f9ff"/><stop offset="1" stop-color="#9fc3f0"/></linearGradient>
+                <linearGradient id="ribbon" x2=".95" y2=".25" gradientUnits="objectBoundingBox"><stop stop-color="#b8d5ff"/><stop offset=".32" stop-color="#f5fbff"/><stop offset=".65" stop-color="#e0edff"/><stop offset="1" stop-color="#a0bdf2"/></linearGradient>
+                <linearGradient id="bow" x2=".3" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#eff8ff"/><stop offset=".37" stop-color="#c4ddff"/><stop offset=".68" stop-color="#8ba8e8"/><stop offset="1" stop-color="#f2f9ff"/></linearGradient>
+                <linearGradient id="bow-fold" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#536aac"/><stop offset="1" stop-color="#b8d5ff"/></linearGradient>
+                <radialGradient id="ground"><stop stop-color="#bdd8ff" stop-opacity=".66"/><stop offset="1" stop-color="#a7c7fb" stop-opacity="0"/></radialGradient>
+                <pattern id="wrapping" width="23" height="22" patternUnits="userSpaceOnUse"><path d="M9 8l1.1 2.9L13 12l-2.9 1.1L9 16l-1.1-2.9L5 12l2.9-1.1Z" fill="#f2f9ff" opacity=".28"/><circle cx="19" cy="4" r="1.1" fill="#e4efff" opacity=".35"/></pattern>
+              </defs>
+              <ellipse cx="275" cy="286" rx="248" ry="37" fill="url(#ground)"/>
+              <ellipse cx="276" cy="288" rx="208" ry="17" fill="#17234e" opacity=".25"/>
+              <path d="M79 235c-74-27-10-72 142-80 149-8 278 22 274 55-1 18-36 34-93 46" fill="none" stroke="#c1d6fc" stroke-opacity=".3" stroke-dasharray="2 7" stroke-linecap="round"/>
+              <g class="art-stars" style="color:#e0ecff">
+                <use href="#sparkle" x="99" y="94" width="25" height="25"/><use href="#sparkle" x="421" y="86" width="28" height="28"/><use href="#sparkle" x="478" y="174" width="15" height="15"/><use href="#sparkle" x="54" y="190" width="12" height="12"/><use href="#sparkle" x="152" y="61" width="12" height="12"/><use href="#sparkle" x="394" y="126" width="13" height="13"/><use href="#sparkle" x="355" y="42" width="11" height="11"/><use href="#sparkle" x="132" y="167" width="9" height="9"/>
+                <g fill="currentColor"><circle cx="77" cy="143" r="2.6"/><circle cx="454" cy="131" r="2"/><circle cx="177" cy="115" r="2"/><circle cx="408" cy="65" r="2"/><circle cx="490" cy="223" r="2"/><circle cx="65" cy="260" r="1.5"/><circle cx="470" cy="264" r="1.5"/></g>
+                <use href="#icon-heart" x="69" y="106" width="17" height="17" transform="rotate(-17 78 114)" style="color:#efc9ea"/><use href="#icon-heart" x="449" y="151" width="23" height="23" transform="rotate(17 461 162)" style="color:#efc9ea"/>
+              </g>
+              <g class="gift-box">
+                <ellipse cx="275" cy="283" rx="105" ry="13" fill="#18264e" opacity=".28"/>
+                <path d="M186 153l121 24 61-30v101q0 5-5 8l-53 30q-4 2-9 1l-110-23q-5-1-5-7Z" fill="url(#box-front)" stroke="#b3cff7" stroke-width="1"/>
+                <path d="M307 177l61-30v101q0 5-5 8l-53 30-3 1Z" fill="url(#box-side)"/>
+                <path d="M186 153l121 24v110l-116-23q-5-1-5-7Z" fill="url(#wrapping)"/>
+                <path d="M233 164l26 5v109l-26-5Z" fill="url(#ribbon)"/><path d="M331 165l17-8v108l-17 10Z" fill="#cee4ff" opacity=".83"/>
+                <path d="M186 154l121 24 61-31v22l-61 32-121-26Z" fill="#2c4c8b" opacity=".23"/>
+                <g class="gift-lid">
+                  <path d="M176 137l66-30 137 22-70 37Z" fill="url(#box-top)" stroke="#deefff" stroke-width="1.5" stroke-linejoin="round"/>
+                  <path d="M176 137l133 27 70-35v27l-70 37-133-28Z" fill="url(#box-front)" stroke="#c2dbfb" stroke-width="1.2" stroke-linejoin="round"/>
+                  <path d="M309 164l70-35v27l-70 37Z" fill="url(#box-side)"/>
+                  <path d="M176 139l132 27v25l-132-26Z" fill="url(#wrapping)"/>
+                  <path d="M222 146l67-32 23 4-67 33v29l-23-5Z" fill="url(#ribbon)"/>
+                  <path d="M209 122l19-9 125 29v28l-19 10v-27Z" fill="url(#ribbon)"/>
+                  <path d="M274 126c-21 9-30 23-45 28l11 4-5 7c20-5 30-19 43-34 15 14 25 17 47 17l-6-7 9-5c-22 2-35-5-49-14Z" fill="url(#ribbon)" stroke="#d7e6ff" stroke-width="1"/>
+                  <path d="M278 125c-32 3-67-1-73-19-3-10 2-25 10-34 13-13 42 7 63 45 16-34 39-52 54-48 10 2 23 17 21 29-3 18-47 29-75 27Z" fill="url(#bow)" stroke="#e3efff" stroke-width="1.4"/>
+                  <path d="M271 119c-21-29-50-45-57-26-5 14 20 24 57 26Zm15 0c30-4 61-18 57-29-5-13-32-2-57 29Z" fill="url(#bow-fold)"/>
+                  <path d="M214 96c12-7 35 9 53 21m23 0c17-15 40-24 51-26" fill="none" stroke="#e1edff" stroke-opacity=".7" stroke-width="1.4"/>
+                  <path d="M267 116c3-6 11-8 19-6 6 2 7 12 2 16-5 4-17 5-21 0-2-3-2-7 0-10Z" fill="url(#ribbon)" stroke="#e9f2ff" stroke-width="1.3"/>
+                </g>
+              </g>
+              <g class="panda-pair">
+                <use href="#panda-heart" x="59" y="148" width="158" height="158" transform="rotate(-8 138 227)"/>
+                <use href="#panda" x="339" y="157" width="148" height="148" transform="rotate(10 413 231)"/>
+                <path d="M400 276q9-14 17-24m-8 14q-9-3-10-9 8 1 10 9Zm0 0q8-4 13-1-5 5-13 1Z" fill="#aacbc6" stroke="#b1d6d0" stroke-width="1.4" stroke-linecap="round"/>
+                <path d="M417 252c-11-1-10-10-3-7-1-8 8-8 7 0 7-5 11 4 3 6 6 5-2 11-6 4-3 6-10 2-1-3Z" fill="#e9c7ec"/><circle cx="419" cy="250" r="2.9" fill="#fff0be"/>
+                <ellipse cx="402" cy="273" rx="9" ry="6" transform="rotate(-19 402 273)" fill="url(#ink)"/>
+              </g>
+            </svg>
+            <span class="gift-glow" aria-hidden="true"></span>
+            <span class="gift-particles" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div class="opening-footer" aria-hidden="true"><span></span> AWAL DARI CERITA KECIL KITA <span></span></div>
+        <noscript><p class="noscript">The gift animation needs JavaScript. <a href="#birthday-world">Read your birthday story instead.</a></p><style>#birthday-world[hidden],#love-letter:not([open]){display:block}.gift-trigger,.primary-button{pointer-events:none}.letter-close{display:none}</style></noscript>
+      </section>
+
+      <div id="birthday-world" hidden>
+        <header class="story-header">
+          <a class="wordmark" href="#birthday"><span class="brand-icon"><svg aria-hidden="true"><use href="#icon-heart"/></svg></span><span>A Little Gift<span class="wordmark-sub">A Forever Memory</span></span></a>
+          <nav aria-label="Birthday chapters">
+            <a href="#little-world">Dunia kita</a><a href="#letter">Surat</a><a href="#little-things">Hal-hal kecil</a>
+          </nav>
+        </header>
+        <section id="birthday" class="chapter birthday" aria-labelledby="birthday-title">
+          <div class="chapter-inner">
+            <p class="eyebrow"><span aria-hidden="true">✦</span> <time datetime="12-24">DECEMBER 24</time> <span aria-hidden="true">✦</span></p>
+            <h2 id="birthday-title" tabindex="-1">Selamat Ulang Tahun</h2>
+              <h1>Distra Aurelia Faradina</h1>
+            <h2><em>♡</em></h2>
+            <p class="chapter-copy">Hari ini terasa jauh lebih spesial, karena di hari ini seseorang seistimewa kamu lahir ke dunia.</p>
+            <div class="birthday-art" aria-hidden="true"><span>✧</span><svg viewBox="0 0 180 180"><use href="#panda-heart"/></svg><span>✦</span></div>
+            <a class="text-link" href="#little-world">Masuk ke dunia kecil kita <span aria-hidden="true">↓</span></a>
+          </div>
+        </section>
+
+        <section id="little-world" class="chapter little-world" aria-labelledby="world-title">
+          <div class="world-layout">
+            <div class="chapter-inner" data-reveal>
+              <p class="eyebrow">01 / TEMPAT KITA</p>
+              <h2 id="world-title">Dunia kecil<br/><em>yang kubuat untuk kamu.</em></h2>
+              <p class="chapter-copy">
+                kalau aku bisa kasih kamu satu dunia, aku pengen ngasih kamu sebuah dunia kecil yang bakal aku penuhin dengan hal-hal yang bisa bikin kamu selalu tersenyum.
+                dunia di mana kamu bisa merasa aman, nyaman, dan bebas jadi diri kamu sendiri tanpa harus selalu terlihat kuat.
+                dan ketika dunia di luar sana terasa melelahkan, aku harap tempat ini bisa jadi tempat kamu pulang, tempat kamu beristirahat dan tahu kalau kamu nggak harus menghadapi semuanya sendirian.
+              </p>
+            </div>
+            <div class="world-art" aria-hidden="true" data-reveal>
+              <div class="world-orbit"></div><span class="world-star one">✧</span><span class="world-star two">✦</span><span class="world-star three">♡</span>
+              <svg viewBox="0 0 180 180"><use href="#panda-heart"/></svg>
+              <span class="island"></span>
+              <span class="world-caption">tempat ternyaman buat pulang</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="letter" class="chapter letter" aria-labelledby="letter-title">
+          <div class="chapter-inner" data-reveal>
+            <p class="eyebrow">02 / DENGAN PENUH CINTA</p>
+            <h2 id="letter-title">Surat <em>dari hatiku.</em></h2>
+            <p class="chapter-copy">Ada beberapa hal yang nggak mau aku biarin cuma tersimpan di hati.</p>
+            <button class="envelope-trigger" id="envelope-trigger" type="button" aria-haspopup="dialog" aria-controls="love-letter">
+              <span class="envelope" aria-hidden="true"><span class="envelope-paper"></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="envelope-seal"><svg><use href="#icon-heart"/></svg></span></span>
+              <span class="envelope-label">Buka suratmu <span aria-hidden="true">↗</span></span>
+            </button>
+            <dialog class="letter-dialog" id="love-letter" aria-labelledby="love-letter-title">
+              <div class="letter-paper">
+                <form method="dialog"><button class="letter-close" aria-label="Tutup surat" autofocus>×</button></form>
+                <p class="eyebrow">BANDUNG · 24 DECEMBER</p>
+                <!-- PERSONALIZE: Replace the greeting, paragraphs, and signature with your own words. -->
+                <h3 id="love-letter-title">Sayangku,</h3>
+                <p>Kalau aku bisa nyimpen rasa nyaman yang kamu kasih ke aku di dalam sebuah botol kecil, aku bakal buka botol itu setiap kali dunia terasa terlalu ramai. Entah gimana caranya, kamu selalu bisa bikin hal-hal sederhana terasa begitu berarti. Bahkan dari kejauhan, kamu tetap bisa jadi tempat yang paling ingin aku tuju.</p>
+                <p>Aku suka banget dengerin kamu cerita, apalagi kalau kamu lagi semangat sampai ceritanya loncat-loncat ke bagian paling seru. Aku suka setiap obrolan kita, setiap tawa, dan hal-hal kecil yang mungkin kelihatannya biasa aja, tapi selalu berhasil bikin aku kangen. Semoga masih ada banyak cerita yang bisa kita bagi, sampai nanti kita nggak perlu lagi dipisahkan jarak.</p>
+                <p>Di hari ulang tahun kamu ini, aku berharap kamu bisa bahagia dengan cara-cara sederhana, banyak ketawa, dan ngerasain hal-hal baik yang mungkin selama ini kamu tunggu. Semoga di umur yang baru ini, hidup lebih banyak ngasih kamu alasan buat tersenyum daripada alasan buat sedih. Kamu pantas dapetin banyak hal baik, sayang.</p>
+                <p class="signature">B♡</p>
+              </div>
+            </dialog>
+          </div>
+        </section>
+
+        <section id="little-things" class="chapter little-things" aria-labelledby="things-title">
+          <div class="chapter-inner" data-reveal>
+            <p class="eyebrow">03 / HAL-HAL KECIL</p>
+            <h2 id="things-title">Hal-hal kecil yang <em>bikin kamu istimewa.</em></h2>
+            <p class="chapter-copy">Hal-hal tentang kamu yang selalu bikin aku bahagia</p>
+          </div>
+          <!-- PERSONALIZE: Swap these three notes for memories and details only the two of you know. -->
+          <ul class="scrapbook" data-reveal>
+            <li><span class="scrap-deco" aria-hidden="true">✿</span><p class="eyebrow">01 / TAWA KAMU</p><h3>Tawa kamu yang khas.</h3><p>Suara tawa kamu yang selalu punya cara sendiri buat bikin aku ikut bahagia.</p></li>
+            <li><span class="scrap-deco" aria-hidden="true">♡</span><p class="eyebrow">02 / HATI KAMU</p><h3>Cara kamu peduli.</h3><p>Kamu punya cara sendiri buat nunjukin kalau kamu peduli. Hal-hal kecil yang kamu lakuin mungkin sederhana, tapi selalu berarti buat aku.</p></li>
+            <li><span class="scrap-deco" aria-hidden="true">✧</span><p class="eyebrow">03 / HARI-HARI KITA</p><h3>Nggak harus ke mana-mana.</h3><p>Sebenernya hal yang paling aku pengenin cuma bisa ngobrol lebih lama sama kamu, dengerin cerita kamu, dan menikmati waktu kita tanpa harus buru-buru mengakhiri panggilan.</p></li>
+          </ul>
+        </section>
+
+        <section id="forever" class="chapter sky forever" aria-labelledby="forever-title">
+          <div class="stars" aria-hidden="true"></div><div class="cloudbank" aria-hidden="true"></div>
+          <div class="chapter-inner" data-reveal>
+            <div class="moon-art" aria-hidden="true"><span class="moon"></span><span class="moon-sparkle">✧</span><svg viewBox="0 0 180 180"><use href="#panda"/></svg></div>
+            <p class="eyebrow">04 / PESAN SELAMANYA</p>
+            <h5 id="forever-title">Surat ini akan selalu abadi bersama <em class="shimmer-text">kamu</em> seperti <em class="shimmer-text">aku.</h5>
+            <p>Seberapa pun banyaknya hari yang berlalu, aku harap kamu nggak pernah lupa kalau kamu disayang, dihargai, dan punya tempat yang istimewa di hati aku.</p>
+            <p>Dunia kecil ini bakal selalu ada di sini, kapan pun kamu butuh diingetin tentang betapa berharganya kamu.</p>
+            <p class="signoff">Selamat ulang tahun, sayangku. ♡</p>
+            <button class="replay-button" id="replay-button" type="button"><span aria-hidden="true">↺</span> Bungkus hadiahnya lagi</button>
+          </div>
+          <footer>Sebuah Dedikasi untuk Hadiah Abadi.</footer>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="script.js"></script>
+    <!--BODY END-->
+  </body>
+</html>
+

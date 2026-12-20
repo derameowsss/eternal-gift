@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 245" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="mist" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#a9bde9" stop-opacity=".24"/><stop offset="1" stop-color="#7898db" stop-opacity=".03"/></linearGradient>
+    <linearGradient id="low" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#bed2f7" stop-opacity=".2"/><stop offset="1" stop-color="#526fb3" stop-opacity=".02"/></linearGradient>
+  </defs>
+  <path d="M0 53c38-16 86-7 109 19 49-14 96 11 107 47 44-13 92 2 107 31 58-10 102 7 125 30 53-17 112-8 151 15 69-14 140-14 201 1 65-22 155-20 200 1 57-26 115-23 153-7 19-29 68-46 112-36 17-37 64-54 115-48 15-39 62-54 106-45 25-31 70-45 114-31v215H0Z" fill="url(#mist)"/>
+  <path d="M0 135c54-17 113-4 141 27 58-15 118 3 142 32 55-10 107 6 130 27 70-13 141-8 195 5 71-13 151-9 192 5 51-15 132-20 183-7 46-20 112-24 155-12 34-24 88-30 130-20 20-35 80-50 135-36 31-39 113-61 197-29v118H0Z" fill="url(#low)"/>
+</svg>
